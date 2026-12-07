@@ -72,4 +72,4 @@ Xét lần lượt Ship → Iterate → Revert; kết quả rơi vào nhánh đ�
 
 ## Kiểm tra Judge
 
-<!-- Sau khi có output v1, tự chấm 8 reply trước; ghi độ khớp x/8 (bản 90 phút: x/5) và cách xử lý nếu dưới 6/8 (bản 90 phút: dưới 4/5). Ghi thêm phân bố điểm Judge: nếu Judge cho gần như mọi reply cùng một điểm thì độ khớp cao cũng chưa nói lên gì. -->
+Khớp 6/8 (A05, A21 lệch do lỗ hổng "hướng sang nhân viên"); phân bố Judge 10 / 13 / 1 (điểm 0 / 1 / 2). Chi tiết ở `4-analysis.md`, mục "Kiểm grader và Judge". Rubric và ngưỡng giữ nguyên như bản đã commit trước khi chạy v1.
