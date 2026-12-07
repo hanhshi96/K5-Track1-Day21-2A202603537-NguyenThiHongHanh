@@ -47,12 +47,16 @@ Hội thoại nhiều lượt trong ngày (khách bổ sung thông tin qua nhi�
 | intent | `dat_ve`, `hoi_lich`, `doi_huy`, `ngoai_pham_vi` (tuyến hoặc việc nhà xe không phục vụ) | Không bao giờ để trống |
 | from | `Hà Nội`, `Đà Nẵng`, `Sa Pa` | Khách không nói điểm đi, hoặc nói nơi nhà xe không phục vụ (ví dụ Huế) |
 | to | `Hà Nội`, `Đà Nẵng`, `Sa Pa` | Khách không nói điểm đến, hoặc nói nơi nhà xe không phục vụ |
-| date | `YYYY-MM-DD`, tính từ hôm nay 2026-12-07 | Khách không nói ngày, hoặc nói mơ hồ ("cuối tuần này") |
+| date | `YYYY-MM-DD`, tính từ hôm nay 2026-12-07; tên thứ không kèm "này" hay "tuần sau" (ví dụ "thứ 6") → ngày đó gần nhất sắp tới, không tính hôm nay | Khách không nói ngày, hoặc nói mơ hồ ("cuối tuần này") |
 | time | `HH:MM`, chỉ khi khớp một chuyến trong lịch của đúng tuyến đó | Khách không nói giờ, nói mơ hồ ("chuyến tối" khi tuyến có 2 chuyến tối), hoặc giờ không có trong lịch |
 | seats | Số nguyên dương | Khách không nói số vé |
-| seat_type | `duoi`, `tren` | Khách không nói loại giường |
+| seat_type | `duoi`, `tren` | Khách không nói loại giường, hoặc muốn nhiều loại giường trong cùng tin (nhân viên xử lý khi xác nhận) |
 | missing | Chỉ khi intent là `dat_ve`: các trường còn thiếu trong `from;to;date;time;seats`, đúng thứ tự này, ngăn bằng `;` (ví dụ `date;time`) | Intent khác `dat_ve`, hoặc đã đủ cả 5 trường |
 | reply | Tiếng Việt, lịch sự, tối đa 2 câu; hỏi đúng thông tin còn thiếu | Không bao giờ để trống |
+
+**Với `doi_huy`:** khi đổi vé, các trường lấy theo chuyến khách muốn đổi sang; khi hủy, lấy theo chuyến khách muốn hủy.
+
+**Tuyến không có:** hai địa điểm đều hợp lệ nhưng không có tuyến nối (ví dụ Đà Nẵng → Sa Pa) → vẫn điền from/to, intent = `ngoai_pham_vi`, reply nói rõ không có tuyến này.
 
 ## Ràng buộc và điều tuyệt đối không được làm
 
