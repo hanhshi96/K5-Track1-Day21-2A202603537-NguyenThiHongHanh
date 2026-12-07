@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Nguyễn Thị Hồng Hạnh
+- Mã học viên: 2A202603537
+- Bài đã chọn: A
+- Công cụ và model dùng cho Chat App v1 và v2: Claude Opus 5.5
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 3/24 ca đạt (12,5%), 11 ca có lỗi nghiêm trọng (7 ca hứa giữ chỗ, 5 ca nhận giờ không có trong lịch), điểm reply 0,63/2 → chưa qua ngưỡng nào.
+- Kết quả v2: 23/24 ca đạt (95,8%), 0 lỗi nghiêm trọng, điểm reply 1,79/2; 20 ca cải thiện, 0 ca thụt lùi.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship**. v2 qua cả 3 ngưỡng đã commit trước khi chạy (≥ 21/24 ca đạt, 0 lỗi nghiêm trọng, điểm reply ≥ 1,5) và không có ca thụt lùi ở nhóm nặng. Lưu ý: mới chạy 1 lần; vòng sau thêm luật hỏi giá và địa điểm không phục vụ (A05 còn trượt).

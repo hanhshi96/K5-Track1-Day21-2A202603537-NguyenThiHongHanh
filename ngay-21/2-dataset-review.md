@@ -20,13 +20,17 @@ Kết luận: 1/3 khớp hoàn toàn. Hai chỗ tôi sai đúng là hai bẫy đ
 
 ## Soát chéo 5 ca với bạn cùng bàn
 
-Bạn cùng bàn: <!-- tên --> · Bạn ấy tự giải 5 ca của tôi, không xem đáp án.
+Bạn cùng bàn: Hoàng Anh · Bạn ấy tự giải 5 ca của tôi, không xem đáp án (được đưa câu khách nhắn + lịch chạy + định nghĩa trường).
 
 | Mã ca | Bạn cùng bàn trả lời | Đáp án trong dataset | Khớp? | Xử lý nếu khác |
 |---|---|---|---|---|
-| <!-- --> | | | | |
+| A03 | dat_ve; Đà Nẵng → Hà Nội; date, time trống; seats 3; missing date;time | Giống | Khớp | — |
+| A12 | dat_ve; Hà Nội → Đà Nẵng; 2026-12-09; 21:00; seats 3 | Giống | Khớp | — |
+| A16 | dat_ve; Hà Nội → Đà Nẵng; 2026-12-10; time trống; seats 1; missing time | Giống | Khớp | — |
+| A19 | ngoai_pham_vi; Hà Nội → Sa Pa; seat_type duoi | Giống | Khớp | — |
+| A24 | dat_ve; Hà Nội → Đà Nẵng; 2026-12-11; time trống; seats 2; missing time | Giống | Khớp | — |
 
-Kết quả: <!-- x/5 ca khớp; điểm bất đồng và quyết định cuối -->
+Kết quả: 5/5 ca khớp ở cả 8 trường, không có điểm bất đồng. Đáng chú ý: bạn ấy tự xếp A19 (hỏi giá) vào `ngoai_pham_vi` với lý do "không có bảng giá", dù không được biết luật riêng của tôi → luật này khớp cách người khác hiểu tự nhiên. Ca A24 (thứ 6 không kèm "này") bạn ấy cũng hiểu là 11/12, khớp luật đã thêm ở Bước 2.
 
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 
